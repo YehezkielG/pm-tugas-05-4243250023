@@ -178,6 +178,22 @@ class HalamanUmkm extends StatelessWidget {
           ),
           const SizedBox(height: 8),
 
+          const KartuMenu(
+            nama: 'Bolu Meranti Keju',
+            harga: 75000,
+            kategori: 'Oleh-Oleh',
+            deskripsi:
+                'Bolu gulung lembut khas Medan dengan isian krim dan parutan keju melimpah.',
+          ),
+          const SizedBox(height: 8),
+
+          const KartuMenu(
+            nama: 'Es Markisa Segar',
+            harga: 15000,
+            kategori: 'Minuman',
+            deskripsi:
+                'Minuman sari buah markisa asli Berastagi yang manis asam menyegarkan.',
+          ),
 
           const SizedBox(height: 24),
 
