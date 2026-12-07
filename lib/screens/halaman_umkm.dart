@@ -65,7 +65,7 @@ class HalamanUmkm extends StatelessWidget {
         actions: [
           IconButton(
             tooltip: isDarkMode ? 'Ganti ke mode terang' : 'Ganti ke mode gelap',
-            onPressed: () => onThemeChangied(!isDarkMode),
+            onPressed: () => onThemeChanged(!isDarkMode),
             icon: Icon(
               isDarkMode ? Icons.light_mode_outlined : Icons.dark_mode_outlined,
             ),
