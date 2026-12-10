@@ -102,4 +102,4 @@ flutter test
 
 ## 7. Pernyataan Penggunaan AI
 
-AI digunakan sebagai asisten pendukung dalam merancang struktur widget, menyesuaikan komponen Material Design 3, menyusun dokumentasi README, serta memverifikasi widget test. Seluruh penyesuaian konten, pengujian, dan validasi hasil akhir dilakukan oleh mahasiswa.
+AI digunakan sebagai asisten pendukung dalam merancang struktur widget, menyesuaikan komponen Material Design 3, menyusun dokumentasi README, serta memverifikasi widget test. Seluruh penyesuaian konten, pengujian, dan validasi hasil akhir dilakukan oleh saya.
